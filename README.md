@@ -10,7 +10,7 @@
 <!-- ATLAS:LIVE:START -->
 ```text
 atlas@SPECULAR-CORE:~$ status
-[deploy]   ● operational · cd62a1f · 2026-11-26 18:48 UTC
+[deploy]   ● operational · 9977514 · 2026-12-07 10:45 UTC
 [estate]   35 governed public repos
 [writing]  W-12 · Building Signal Garden as a Real-Time Browser DSP Instrument
 atlas@SPECULAR-CORE:~$ _
