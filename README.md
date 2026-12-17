@@ -10,7 +10,7 @@
 <!-- ATLAS:LIVE:START -->
 ```text
 atlas@SPECULAR-CORE:~$ status
-[deploy]   ● operational · 90f3a17 · 2026-12-16 18:05 UTC
+[deploy]   ● operational · 5bcb4ee · 2026-12-17 11:13 UTC
 [estate]   35 governed public repos
 [writing]  W-13 · Scoring a Live Estate as Four Chip-Music Movements
 atlas@SPECULAR-CORE:~$ _
