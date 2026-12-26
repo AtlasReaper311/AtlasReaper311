@@ -10,13 +10,13 @@
 <!-- ATLAS:LIVE:START -->
 ```text
 atlas@SPECULAR-CORE:~$ status
-[deploy]   ● operational · c5b83d9 · 2026-12-26 12:59 UTC
-[estate]   35 governed public repos
+[deploy]   ● operational · 3d48365 · 2026-12-26 21:14 UTC
+[estate]   36 governed public repos
 [writing]  W-13 · Scoring a Live Estate as Four Chip-Music Movements
 atlas@SPECULAR-CORE:~$ _
 ```
 
-![estate: 35 repos](https://img.shields.io/badge/estate-35_repos-f5a623?style=flat-square&labelColor=0a0a0f) ![deploy: operational](https://img.shields.io/badge/deploy-operational-4ade80?style=flat-square&labelColor=0a0a0f) [![writing: W-13](https://img.shields.io/badge/writing-W--13-e8e8e0?style=flat-square&labelColor=0a0a0f)](https://atlas-systems.uk/writing/system-symphony-chip-score/)
+![estate: 36 repos](https://img.shields.io/badge/estate-36_repos-f5a623?style=flat-square&labelColor=0a0a0f) ![deploy: operational](https://img.shields.io/badge/deploy-operational-4ade80?style=flat-square&labelColor=0a0a0f) [![writing: W-13](https://img.shields.io/badge/writing-W--13-e8e8e0?style=flat-square&labelColor=0a0a0f)](https://atlas-systems.uk/writing/system-symphony-chip-score/)
 
 <sub>governed estate + live publish state · refreshes every 6 hours · updates through a validated pull request</sub>
 <!-- ATLAS:LIVE:END -->
